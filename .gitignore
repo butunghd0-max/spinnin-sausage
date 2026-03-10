@@ -1,0 +1,10 @@
+# Build output
+*.exe
+*.o
+*.obj
+
+# VS Code workspace config (keep .vscode tracked)
+
+# OS files
+Thumbs.db
+.DS_Store
